@@ -1,2 +1,3 @@
-nvcc -o ./bin/test_local ./src/main.cu -I src -O3
-./bin/test_local
+#!/bin/bash
+
+../../scripts/run_local_nvshmem.sh ./src/main.cu
